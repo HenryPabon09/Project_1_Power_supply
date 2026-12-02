@@ -1,0 +1,7 @@
+Change Component Designator: Old Designator=* New Designator=*100
+Change Component Designator: Old Designator=*? New Designator=*101
+Change Component Designator: Old Designator=*? New Designator=*102
+Change Component Designator: Old Designator=*Var New Designator=*Var100
+Change Component Designator: Old Designator=C100 New Designator=C101
+Change Component Designator: Old Designator=C? New Designator=C100
+Change Component Designator: Old Designator=C? New Designator=C102
