@@ -1,17 +1,23 @@
-# Modelo 3D de la fuente de alimentación
+# Modelo tridimensional
 
-En esta carpeta se almacenan los archivos del diseño tridimensional de la fuente y su caja (carcasa).
+Esta carpeta contiene los recursos gráficos y geométricos del conjunto de la fuente de alimentación multisalida.
 
-## Archivos del modelo
+## Archivos disponibles
 
-- Modelo 3D de la fuente ensamblada.
-- Diseño de la caja y sus piezas individuales.
-- Archivos editables del software CAD utilizado.
-- Exportaciones para fabricación o visualización (por ejemplo, STL, STEP o 3MF).
-- Imágenes o renders del diseño final, si aplica.
+| Archivo | Formato | Uso |
+|:--|:--:|:--|
+| [Power_Suppply.png](Power_Suppply.png) | PNG | Imagen de presentación del modelo |
+| [Power_Suppply.stl](Power_Suppply.stl) | STL | Geometría exportada para visualización o fabricación |
 
-## Recomendaciones
+## Vista del conjunto
 
-- Mantener nombres de archivo descriptivos y versiones identificables.
-- Incluir las piezas individuales y el ensamblaje completo cuando corresponda.
-- Evitar subir archivos temporales o duplicados.
+<div align="center">
+  <img src="Power_Suppply.png" alt="Modelo tridimensional de la fuente de alimentación" width="760">
+</div>
+
+## Consideraciones
+
+- El archivo STL es una exportación geométrica; no sustituye al archivo CAD editable del software de modelado.
+- Antes de fabricar piezas, comprobar dimensiones, tolerancias, orientación y compatibilidad del ensamblaje.
+- Mantener nombres y revisiones identificables al incorporar nuevas exportaciones.
+
