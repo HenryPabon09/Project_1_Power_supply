@@ -10,7 +10,7 @@
 
   <br>
 
-  <img src="https://img.shields.io/badge/Disciplina-Electr%C3%B3nica%20de%20potencia-173B57?style=for-the-badge" alt="Electrónica de potencia">
+  <img src="https://img.shields.io/badge/Asignatura-Dise%C3%B1o%20y%20Prototipado%20Electr%C3%B3nico-173B57?style=for-the-badge" alt="Diseño y Prototipado Electrónico">
   <img src="https://img.shields.io/badge/EDA-Altium%20Designer-176B87?style=for-the-badge" alt="Altium Designer">
   <img src="https://img.shields.io/badge/Documentaci%C3%B3n-T%C3%A9cnica-64748B?style=for-the-badge" alt="Documentación técnica">
 
@@ -106,5 +106,5 @@ Pereira, Colombia · 2026
 ---
 
 <div align="center">
-  <sub>Proyecto académico · Electrónica de potencia · Diseño de PCB</sub>
+  <sub>Proyecto académico · Diseño y Prototipado Electrónico · Diseño de PCB</sub>
 </div>
