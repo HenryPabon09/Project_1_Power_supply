@@ -156,8 +156,28 @@ DocumentPath=Project Outputs for Project1_Power_Supply\Move Component(s) Origin 
 DItemRevisionGUID=
 
 [Parameter1]
+Name=GlobalBoardName
+Value=Power_Supply_HERX
+
+[Parameter2]
 Name=GlobalDrawnBy
-Value=H_Y.PABÓN
+Value=H_Y.PABON
+
+[Parameter3]
+Name=GlobalProjectName
+Value=Power_Supply
+
+[Parameter4]
+Name=GlobalReleaseDate
+Value=Unknow
+
+[Parameter5]
+Name=GlobalRevision
+Value=1
+
+[Parameter6]
+Name=GlobalVersion
+Value=10
 
 [Configuration1]
 Name=Sources
